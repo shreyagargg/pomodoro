@@ -1,0 +1,125 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  /* background-color: cyan; */
+  background-image: url("assets/bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+ 
+}
+
+.card{
+  position: absolute;
+  /* background-color: rgba(233, 156, 198, 0.2); */
+  background-color: #44000033;
+  /* border-color: pink; */
+  border-radius: 20px;
+  border: 8px pink groove;
+  /* border-style: groove; */
+  height: 65%;
+  width: 44%;
+  left: 28%;
+  top: 18%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);}
+
+h1{
+  font-size: 100px;
+  color: black;
+  /* background-color: purple; */
+  margin: 50px;
+}
+
+h2{
+  font-size: 40px;
+  color: black;
+  margin: 10px;
+}
+
+img{
+  height: 150px;
+  width: 150px;
+  margin-top: 20px;
+}
+
+/* .hexagon {
+  width: 150px;
+  height: 113px; 
+  background: goldenrod;
+  clip-path: polygon(
+    25% 0%,
+    75% 0%,
+    100% 50%,
+    75% 100%,
+    25% 100%,
+    0% 50%
+  );
+} */
+
+.btns{
+  display: flex;
+  /* flex-direction: row; */
+  /* justify-content: center; */
+  /* align-items: center; */
+  gap: 20px;
+  /* background-color: lightblue; */
+}
+
+.hexagon {
+  width: 80px;
+  height: 80px;
+  background: pink; /* dark slate */
+  clip-path: polygon(
+    25% 6.7%,
+    75% 6.7%,
+    100% 50%,
+    75% 93.3%,
+    25% 93.3%,
+    0% 50%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  color: #60a5fa; /* soft blue */
+}
+
+.hex-icon {
+  filter:
+    drop-shadow(0 1px 1px rgba(255,255,255,0.25))
+    drop-shadow(0 2px 6px rgba(96,165,250,0.45));
+  transform: translateY(-1px);
+  transition: 
+    filter 0.25s ease,
+    transform 0.25s ease,
+    opacity 0.25s ease;
+  opacity: 0.95;
+}
+
+/* Hover = slightly more "uthaa hua" */
+.hexagon:hover .hex-icon {
+  transform: translateY(-2px) scale(1.05);
+  filter:
+    drop-shadow(0 2px 2px rgba(255,255,255,0.35))
+    drop-shadow(0 4px 10px rgba(96,165,250,0.7));
+  opacity: 1;
+
+}
+
+/* Active click feedback */
+.hexagon:active .hex-icon {
+  transform: translateY(0) scale(0.98);
+  filter:
+    drop-shadow(0 1px 3px rgba(96,165,250,0.4));
+}
+
+.button{
+  background-color: transparent;
+  border: none;
+}
